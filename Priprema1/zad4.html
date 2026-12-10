@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .plava {
+        position: relative;
+        background-color: darkblue;
+        width: 500px;
+        height: 300px;
+      }
+      .zuta {
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        width: 500px;
+        height: 300px;
+        background-color: goldenrod;
+        clip-path: polygon(80px 0px, 440px 0px, 440px 300px);
+      }
+      .zv {
+        position: absolute;
+        width: 50px;
+        height: 50px;
+        background-color: white;
+        clip-path: polygon(
+          50% 0%,
+          61% 35%,
+          98% 35%,
+          68% 57%,
+          79% 91%,
+          50% 70%,
+          21% 91%,
+          32% 57%,
+          2% 35%,
+          39% 35%
+        );
+      }
+      #pr {
+        top: -12%;
+        left: 2%;
+      }
+      #dr {
+        top: 2%;
+        left: 10%;
+      }
+      #tr {
+        top: 16%;
+        left: 20%;
+      }
+      #ct {
+        top: 30%;
+        left: 30%;
+      }
+      #pt {
+        top: 44%;
+        left: 40%;
+      }
+      #st {
+        top: 58%;
+        left: 50%;
+      }
+      #sd {
+        top: 72%;
+        left: 60%;
+      }
+      #os {
+        top: 86%;
+        left: 70%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="plava">
+      <div class="zuta"></div>
+      <div id="pr" class="zv"></div>
+      <div id="dr" class="zv"></div>
+      <div id="tr" class="zv"></div>
+      <div id="ct" class="zv"></div>
+      <div id="pt" class="zv"></div>
+      <div id="st" class="zv"></div>
+      <div id="sd" class="zv"></div>
+      <div id="os" class="zv"></div>
+    </div>
+  </body>
+</html>
